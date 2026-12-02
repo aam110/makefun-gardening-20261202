@@ -1,0 +1,5 @@
+/* Sunpatch Garden — page chrome around the canvas. One job: centre the game. */
+html, body { margin: 0; padding: 0; background: #1e3a14; }
+#stage { max-width: 1280px; margin: 0 auto; padding: 0; }
+#garden { display: block; width: 100%; height: auto; background: #7ec850; cursor: pointer; }
+#caption { margin: 0; padding: 8px 12px; color: #cfe8b0; font: bold 13px Trebuchet MS, Verdana, sans-serif; text-align: center; background: #2e4a1e; }
